@@ -1,10 +1,18 @@
-# Awesome-Compensation-Band-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Compensation Band Management — Salary Range Architecture, Compa-Ratio & Pay Equity Tools" width="100%" />
+</p>
 
-## Top Compensation Band Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 💰 Awesome Compensation Band Management
 
+## 🏆 Top Compensation Band Management Ecosystem (2026)
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Curated List of SaaS Compensation Platforms & Open-Source HRIS / People Analytics Projects**  
 
 *Focused on Salary Range Architecture, Compa-Ratio & Range Penetration Analytics, Equity Modeling, Pay Equity Audits & HRIS Compensation Planning*  
 
@@ -28,19 +36,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global standalone **compensation management software** market is estimated at **$5.17B–$5.7B in 2026** (within a broader $30.4B payroll and compensation suite market), growing at a **7%–11.6% CAGR** driven by global pay transparency mandates (such as the EU Pay Transparency Directive) and AI-assisted merit planning. The sector is **moderately fragmented** overall—with numerous specialized, AI-native benchmarking and total rewards startups—while **concentrated at the enterprise apex** around major HCM suites (Workday, SAP, Oracle, ADP) that bundle native compensation modules.
 
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -56,55 +66,34 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-
-
-- **[ERPNext (Frappe HR)](https://github.com)**  
-
-  Full-featured open-source HR and payroll system supporting employee grades, designations, salary structures, promotion tracking, and automated payroll rules.
-
-
-
-- **[Odoo HR & Payroll](https://github.com)**  
-
-  Modular open-source ERP and HR suite enabling structured salary grades, contract wage ranges, appraisal-linked pay adjustments, and organizational reporting.
-
-
-
-- **[Horilla HRMS](https://github.com)**  
-
-  Modern open-source HR management platform built with Django featuring job positions, allowance/basic pay structures, and employee compensation records.
-
-
-
-- **[OrangeHRM](https://github.com)**  
-
-  Widely deployed open-source HR management software providing configurable pay grades, currency-specific min/max salary ranges, and job title mappings.
-
-
-
-- **[Sentrifugo](https://github.com)**  
-
-  Open-source human resource management system featuring structured pay-frequency configurations, job grades, appraisals, and role-based access controls.
-
-
-
-- **[IceHrm](https://github.com)**  
-
-  Self-hosted HR management system supporting employee salary component tracking, job-level classifications, and exportable compensation audits.
-
-
-
-- **[Apache Superset](https://github.com)**  
-
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source BI workspace ideal for building live compa-ratio distributions, range-penetration scatter plots, and department budget dashboards.
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable alternative for building collaborative compensation band matrices, merit cycle approval workflows, and role-based salary tables.
 
+- **[Odoo HR & Payroll](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source ERP and HR suite enabling structured salary grades, contract wage ranges, appraisal-linked pay adjustments, and organizational reporting.
 
-- **[Metabase](https://github.com)**  
-
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-service open-source analytics platform enabling People Ops teams to query HRIS tables, audit gender/ethnicity pay gaps, and share band compliance alerts.
+
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+  Low-code open-source platform for building internal manager offer calculators, merit review portals, and compensation approval apps.
+
+- **[ERPNext (Frappe HR)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Full-featured open-source HR and payroll system supporting employee grades, designations, salary structures, promotion tracking, and automated payroll rules.
+
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Modern open-source HR management platform built with Django featuring job positions, allowance/basic pay structures, and employee compensation records.
+
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Widely deployed open-source HR management software providing configurable pay grades, currency-specific min/max salary ranges, and job title mappings.
+
+- **[Sentrifugo](https://github.com/sentrifugo/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white)](https://github.com/sentrifugo/sentrifugo/stargazers)  
+  Open-source human resource management system featuring structured pay-frequency configurations, job grades, appraisals, and role-based access controls.
 
 
 
@@ -164,7 +153,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -182,7 +171,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Compensation-Band-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Compensation-Band-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Compensation Band Management**! 🙏 If you find this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with People Ops, Total Rewards, and HRTech communities
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+## ⚠️ Disclaimer
 
 
 
